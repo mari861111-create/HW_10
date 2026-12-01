@@ -9,3 +9,4 @@ rad.json
 *.bclicense
 *.flf
 TestResults.xml
+text_ignore.txt
